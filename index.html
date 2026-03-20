@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permisos en Linux (rwx)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Permisos de archivo (octal → rwx)</h2>
+        
+        <div class="input-group">
+            <label for="permisoInput">Valor octal (3 dígitos, 0-7):</label>
+            <input type="text" id="permisoInput" placeholder="Ej: 755" maxlength="3" inputmode="numeric">
+        </div>
+
+        <div class="select-row">
+            <div class="select-item">
+                <label for="propietario">Propietario</label>
+                <select id="propietario">
+                    <option value="7">7 (rwx)</option>
+                    <option value="6">6 (rw-)</option>
+                    <option value="5">5 (r-x)</option>
+                    <option value="4">4 (r--)</option>
+                    <option value="3">3 (-wx)</option>
+                    <option value="2">2 (-w-)</option>
+                    <option value="1">1 (--x)</option>
+                    <option value="0">0 (---)</option>
+                </select>
+            </div>
+            <div class="select-item">
+                <label for="grupo">Grupo</label>
+                <select id="grupo">
+                    <option value="7">7 (rwx)</option>
+                    <option value="6">6 (rw-)</option>
+                    <option value="5">5 (r-x)</option>
+                    <option value="4">4 (r--)</option>
+                    <option value="3">3 (-wx)</option>
+                    <option value="2">2 (-w-)</option>
+                    <option value="1">1 (--x)</option>
+                    <option value="0">0 (---)</option>
+                </select>
+            </div>
+            <div class="select-item">
+                <label for="otros">Otros</label>
+                <select id="otros">
+                    <option value="7">7 (rwx)</option>
+                    <option value="6">6 (rw-)</option>
+                    <option value="5">5 (r-x)</option>
+                    <option value="4">4 (r--)</option>
+                    <option value="3">3 (-wx)</option>
+                    <option value="2">2 (-w-)</option>
+                    <option value="1">1 (--x)</option>
+                    <option value="0">0 (---)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="result">
+            <p><strong>Representación simbólica:</strong></p>
+            <div class="simbolico" id="permisoSimbolico">rwxrwxrwx</div>
+            <p><strong>Comando:</strong> <code id="comando">chmod 777 archivo</code></p>
+        </div>
+    </div>
+
+    <script src="logica.js"></script>
+</body>
+</html>
