@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 echo "Cambio en main"
+=======
+echo "Contenido inicial" 
+
+echo "Cambio en feature"
+>>>>>>> feature-practica
